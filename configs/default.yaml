@@ -1,0 +1,41 @@
+# Configuration for Synthetic Customer Intelligence Platform
+
+project_name: synthetic-customer-intelligence
+random_seed: 42
+
+data:
+  raw_url: "https://raw.githubusercontent.com/alexeygrigorev/mlbookcamp-code/master/chapter-03-churn-prediction/WA_Fn-UseC_-Telco-Customer-Churn.csv"
+  raw_path: "data/raw/telco_churn.csv"
+  processed_csv_path: "data/processed/telco_churn_cleaned.csv"
+  processed_parquet_path: "data/processed/telco_churn_cleaned.parquet"
+
+schema:
+  id_column: "customerID"
+  target_column: "Churn"
+  
+  continuous_columns:
+    - "tenure"
+    - "MonthlyCharges"
+    - "TotalCharges"
+
+  categorical_columns:
+    - "gender"
+    - "SeniorCitizen"
+    - "Partner"
+    - "Dependents"
+    - "PhoneService"
+    - "MultipleLines"
+    - "InternetService"
+    - "OnlineSecurity"
+    - "OnlineBackup"
+    - "DeviceProtection"
+    - "TechSupport"
+    - "StreamingTV"
+    - "StreamingMovies"
+    - "Contract"
+    - "PaperlessBilling"
+    - "PaymentMethod"
+
+  ordinal_columns:
+    - "SeniorCitizen"
+    - "Contract"

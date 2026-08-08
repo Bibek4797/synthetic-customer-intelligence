@@ -1,0 +1,17 @@
+Dataset,Cluster_ID,Persona,Size,Percentage,Churn_Rate_Pct,Tenure_Mean,MonthlyCharges_Mean,TotalCharges_Mean
+Real,0,High-Risk Digital Churners,1880,26.69,56.06,14.6,84.31,1261.79
+Real,1,Budget Voice Retained,1526,21.67,7.4,30.5,21.08,662.6
+Real,2,Mid-Tier Transition,1609,22.85,25.73,20.6,50.25,1055.99
+Real,3,High-Value Enterprise Loyalists,2028,28.79,14.2,59.6,91.02,5411.14
+VAE,0,Mid-Tier Transition,2098,29.79,17.73,22.8,53.71,1300.06
+VAE,1,High-Value Enterprise Loyalists,2229,31.65,13.64,48.3,80.7,4079.09
+VAE,2,Budget Voice Retained,809,11.49,14.59,30.4,40.01,1350.15
+VAE,3,High-Risk Digital Churners,1907,27.08,38.65,24.0,77.36,1990.5
+CTGAN,0,Budget Voice Retained,1720,24.42,9.07,29.3,21.96,801.9
+CTGAN,1,High-Risk Digital Churners,2589,36.76,48.86,9.0,64.87,657.47
+CTGAN,2,High-Value Enterprise Loyalists,1198,17.01,14.86,63.6,99.53,7487.99
+CTGAN,3,Mid-Tier Transition,1536,21.81,21.94,50.9,73.76,2723.2
+Diffusion,0,Mid-Tier Transition,2077,29.49,18.68,33.3,82.22,2751.92
+Diffusion,1,Budget Voice Retained,1637,23.24,3.97,26.1,26.35,746.7
+Diffusion,2,High-Risk Digital Churners,2288,32.49,30.29,11.5,62.27,664.74
+Diffusion,3,High-Value Enterprise Loyalists,1041,14.78,6.05,63.9,89.51,5476.77

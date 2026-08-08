@@ -1,0 +1,5 @@
+Dataset,Silhouette_Score,Inertia,High_Risk_Churner_Pct,Budget_Voice_Pct,Enterprise_Loyalist_Pct,Mid_Tier_Transition_Pct
+Real,0.2514,23332.03,26.69,21.67,28.79,22.85
+VAE,0.1447,21188.8,27.08,11.49,31.65,29.79
+CTGAN,0.2483,24929.15,36.76,24.42,17.01,21.81
+Diffusion,0.2033,22494.71,32.49,23.24,14.78,29.49

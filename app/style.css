@@ -1,0 +1,92 @@
+/* app/style.css - Professional Styling for Synthetic Customer Intelligence Platform */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.main-header {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #1E293B;
+    margin-bottom: 0.2rem;
+}
+
+.sub-header {
+    font-size: 1.05rem;
+    color: #64748B;
+    margin-bottom: 1.5rem;
+}
+
+.metric-card {
+    background-color: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    padding: 1.2rem;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.metric-title {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #64748B;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.3rem;
+}
+
+.metric-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #0F172A;
+}
+
+.metric-delta {
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-top: 0.2rem;
+}
+
+.badge-vae {
+    background-color: #E0F2FE;
+    color: #0369A1;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.badge-ctgan {
+    background-color: #FEF3C7;
+    color: #B45309;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.badge-diffusion {
+    background-color: #DCFCE7;
+    color: #15803D;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.info-box {
+    background-color: #F1F5F9;
+    border-left: 4px solid #3B82F6;
+    padding: 1rem;
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 1rem;
+    color: #334155;
+    font-size: 0.95rem;
+}
+
+div.stButton > button {
+    border-radius: 6px;
+    font-weight: 600;
+}

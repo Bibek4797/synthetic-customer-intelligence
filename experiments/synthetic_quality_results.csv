@@ -1,0 +1,4 @@
+Model,Avg_KS_Stat,Avg_Wasserstein,Avg_TVD,Avg_JS_Divergence,Pearson_Frobenius_Diff,Pearson_L1_MAE,Spearman_Frobenius_Diff,Spearman_L1_MAE,CramersV_Frobenius_Diff,CramersV_L1_MAE,Validity_Score,Validity_Pct,Structural_Constraint_Pass_Pct,Detector_ROC_AUC,Detector_Accuracy
+VAE,0.217,254.2957,0.0714,0.0059,0.2196,0.0511,0.1801,0.0431,1.8215,0.0876,0.9429,94.29,94.29,0.8776,0.7891
+CTGAN,0.167,188.3889,0.0291,0.0007,0.5414,0.1053,0.6759,0.1312,0.5699,0.0243,0.7616,76.16,94.77,0.886,0.796
+Diffusion,0.1356,120.0626,0.062,0.0038,0.104,0.0225,0.1843,0.0471,1.118,0.0519,0.856,85.6,96.88,0.8868,0.7905
